@@ -1,0 +1,7 @@
+﻿  student.c
+E:\visualstucommunity\Student_management_system\Student_management_system\student.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+E:\visualstucommunity\Student_management_system\Student_management_system\student.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“student.c”)
+  
+E:\visualstucommunity\Student_management_system\Student_management_system\student.c(100,3): warning C4098: “Read_File”:“void”函数返回值
+  Student_management_system.vcxproj -> E:\visualstucommunity\Student_management_system\x64\Debug\Student_management_system.exe

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Student_management_system/Student_management_system.vcxproj" Id="4029dc1c-748c-4804-981e-00206fda04ea" />
+</Solution>
